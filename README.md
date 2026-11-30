@@ -1,5 +1,3 @@
-[Uploading index.html…]()
-[Portfolio_DDC_Updated (3).zip](https://github.com/user-attachments/files/35605542/Portfolio_DDC_Updated.3.zip)
 <!DOCTYPE html>
 
 <html lang="th">
@@ -388,20 +386,4 @@ document.getElementById('zoomOut').onclick=()=>{zoom=zoom===0?0:Math.max(0,zoom-
 document.getElementById('closeLightbox').onclick=closeLightbox;document.addEventListener('keydown',e=>{if(!lightbox.classList.contains('open'))return;if(e.key==='Escape')closeLightbox();if(e.key==='Tab'){const bs=[...lightbox.querySelectorAll('button')];if(e.shiftKey&&document.activeElement===bs[0]){e.preventDefault();bs.at(-1).focus();}else if(!e.shiftKey&&document.activeElement===bs.at(-1)){e.preventDefault();bs[0].focus();}}});
 </script>
 </body></html>
-
-# DDC Digital Portfolio — 30 พฤศจิกายน 2569
-
-เปิด index.html ด้วย Chrome หรือ Edge เพื่อดูเว็บไซต์ในเครื่อง
-
-- ปรับรูปถ่ายจริงเป็นครึ่งตัว
-- เพิ่มใบอนุญาตจาก PDF หน้า 1 โดยปกปิดเลขใบอนุญาตและลายเซ็นบนภาพจริง
-- รูปทั้งหมดฝังใน HTML ไม่ต้องใช้ assets
-- ไม่รวมไฟล์ PDF ต้นฉบับ
-
-## เผยแพร่
-1. ตรวจสอบสิทธิ์ในการเผยแพร่ภาพและข้อมูลก่อน
-2. อัปโหลด index.html ไปยัง https://github.com/mypublichealth/mypublichealth.github.io แล้ว Commit changes
-3. ตั้ง Settings > Pages > Deploy from a branch > main > / (root) > Save หากยังไม่ได้ตั้ง
-4. ตรวจสอบ Actions และ Visit site
-
-ลิงก์ที่คาดว่าจะใช้หลังเผยแพร่: https://mypublichealth.github.io/
+[Uploading index.html…]()
